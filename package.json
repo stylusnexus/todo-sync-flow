@@ -25,5 +25,8 @@
     "type": "git",
     "url": "https://github.com/stylusnexus/todo-sync-flow.git"
   },
-  "homepage": "https://stylusnexus.github.io/todo-sync-flow/"
+  "homepage": "https://stylusnexus.github.io/todo-sync-flow/",
+  "allowScripts": {
+    "fsevents@2.3.3": true
+  }
 }
